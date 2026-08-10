@@ -6,6 +6,7 @@ __pycache__/
 .ipynb_checkpoints/
 .vscode/
 .idea/
+creditcard.csv
 .DS_Store
 Thumbs.db
 *.log
